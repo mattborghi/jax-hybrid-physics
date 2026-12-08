@@ -1,0 +1,24 @@
+[project]
+name = "jax-hybrid-physics"
+version = "0.1.0"
+description = "JAX + MuJoCo MJX + Equinox hybrid physics simulator showcasing learned residual dynamics"
+authors = [
+    { name = "Matias Borghi", email = "borghi.matias@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "equinox>=0.13.8",
+    "jax[cuda12]>=0.12.1",
+    "matplotlib>=3.11.2",
+    "mujoco>=4.1.0",
+    "mujoco-mjx>=4.1.0",
+    "numpy>=2.5.5",
+    "optax>=0.2.9",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "hybrid_sim"

@@ -1,0 +1,50 @@
+{
+  "arm_2dof": {
+    "name": "arm_2dof",
+    "title": "Scenario 1: 2-DOF Robot Arm (Stribeck Friction & Cable Coupling)",
+    "short_title": "1. 2-DOF Arm\n(Friction/Cable)",
+    "baseline_pos_rmse": 6.636102676391602,
+    "hybrid_pos_rmse": 0.0984749048948288,
+    "rmse_reduction_pct": 98.51607321801755,
+    "baseline_force_rmse": 2.496731996536255,
+    "hybrid_force_rmse": 1.0144591331481934,
+    "force_recovery_pct": 59.36852114862291,
+    "elapsed_sec": 41.21
+  },
+  "quadrotor": {
+    "name": "quadrotor",
+    "title": "Scenario 2: Quadrotor Flight (Aerodynamic Drag & Ground Effect)",
+    "short_title": "2. Quadrotor\n(Ground Effect)",
+    "baseline_pos_rmse": 1.3337711095809937,
+    "hybrid_pos_rmse": 0.0396437868475914,
+    "rmse_reduction_pct": 97.02769189084883,
+    "baseline_force_rmse": 0.5919516086578369,
+    "hybrid_force_rmse": 0.16230693459510803,
+    "force_recovery_pct": 72.58104679145731,
+    "elapsed_sec": 20.78
+  },
+  "planar_push": {
+    "name": "planar_push",
+    "title": "Scenario 3: Planar Pushing (Anisotropic & Spatially Varying Friction)",
+    "short_title": "3. Planar Push\n(Aniso. Friction)",
+    "baseline_pos_rmse": 0.8696197271347046,
+    "hybrid_pos_rmse": 0.35623714327812195,
+    "rmse_reduction_pct": 59.035296444817135,
+    "baseline_force_rmse": 1.366564154624939,
+    "hybrid_force_rmse": 0.6546860337257385,
+    "force_recovery_pct": 52.0925503928924,
+    "elapsed_sec": 20.7
+  },
+  "soft_terrain": {
+    "name": "soft_terrain",
+    "title": "Scenario 4: Hopper on Soft Terrain (Bekker Sand Sinkage & Granular Drag)",
+    "short_title": "4. Soft Terrain\n(Sand/Mud)",
+    "baseline_pos_rmse": 0.4288759231567383,
+    "hybrid_pos_rmse": 0.025470025837421417,
+    "rmse_reduction_pct": 94.06121340411244,
+    "baseline_force_rmse": 12.798635482788086,
+    "hybrid_force_rmse": 2.9224541187286377,
+    "force_recovery_pct": 77.16589301524508,
+    "elapsed_sec": 14.92
+  }
+}
