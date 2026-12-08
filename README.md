@@ -2,6 +2,14 @@
 
 A modular **hybrid robotics physics simulator** that pairs an analytical **MuJoCo MJX** rigid-body core with a data-driven **Equinox** residual force network trained end-to-end through differentiable multi-step rollouts — plus a **real-time 3D MuJoCo Studio** interactive showcase.
 
+> **Blog post:** Read the full write-up on my personal blog: [Building a Hybrid Robotics Physics Engine with JAX, MuJoCo MJX & Equinox](https://mattborghi.github.io/myblog/blog/hybrid-physics-jax-mujoco/)
+
+### Live 3D MuJoCo Studio Web Viewer
+
+![MuJoCo Studio 3D Showcase](results/studio_3d_showcase.png)
+
+### Cross-Scenario OOD Benchmark
+
 ![Summary Dashboard](results/summary_dashboard.png)
 
 ## Architecture
